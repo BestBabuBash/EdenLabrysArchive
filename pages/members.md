@@ -10,7 +10,7 @@ Below are the various members that make up Eden Labrys. Bios are taken from each
 
 Knife Edge Death Match: Transindustrial from Bloomington, IN
 
-[bandcamp here](https://kedm.bandcamp.com/) | [Instagram here](https://www.instagram.com/knife.edge.death.match)
+[bandcamp here](https://kedm.bandcamp.com/)  [Instagram here](https://www.instagram.com/knife.edge.death.match)
 
 
 Love-colored Sky: love-colored sky is an emo band based in illinois/indiana. they specialize in spotlight-incurred paroxyms and scotomas.
