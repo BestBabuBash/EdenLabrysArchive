@@ -13,17 +13,17 @@ Knife Edge Death Match: Transindustrial from Bloomington, IN
 [bandcamp here](https://kedm.bandcamp.com/)  [Instagram here](https://www.instagram.com/knife.edge.death.match)
 
 
-{% include feature/image.html objectid="/object/lovecoloredsky.jpg" width="25" %}
+{% include feature/image.html objectid="/objects/lovecoloredsky.jpg" width="25" %}
 Love-colored Sky: love-colored sky is an emo band based in illinois/indiana. they specialize in spotlight-incurred paroxyms and scotomas.
 
 [Band website here](https://lovecoloredsky.online/)
 
-{% include feature/image.html objectid="/object/Laika.jpg" width="25" %}
+{% include feature/image.html objectid="/objects/Laika.jpg" width="25" %}
 Earth to Laika: Audio engineer and musical project by Laika
 
 [Laika’s Instagram here](https://www.instagram.com/eartht0la1ka)
 
-{% include feature/image.html objectid="/object/Snailey.jpg" width="25" %}
+{% include feature/image.html objectid="/objects/Snailey.jpg" width="25" %}
 Snaileys World: Vocalist, electronic music producer, and composer focusing in hardtech, electro-industrial, breaks, rave, and power electronics. 
 
 [Snailey’s website here](https://snaileyshell.neocities.org/)
