@@ -7,7 +7,7 @@ permalink: /members.html
 
 Below are the various members that make up Eden Labrys. Bios are taken from each respective member's social media, bandcamps or personal websites.
 
-
+{% include feature/image.html image="/object/KEDMpfp.jpg" width="50" %}
 Knife Edge Death Match: Transindustrial from Bloomington, IN
 
 [bandcamp here](https://kedm.bandcamp.com/)  [Instagram here](https://www.instagram.com/knife.edge.death.match)
