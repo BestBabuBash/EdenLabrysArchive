@@ -18,7 +18,7 @@ Love-colored Sky: love-colored sky is an emo band based in illinois/indiana. the
 
 [Band website here](https://lovecoloredsky.online/)
 
-{% include feature/image.html objectid="/objects/Laika.png" width="25" %}
+{% include feature/image.html objectid="/objects/Laika.jpg" width="25" %}
 Earth to Laika: Audio engineer and musical project by Laika
 
 [Laika’s Instagram here](https://www.instagram.com/eartht0la1ka)
