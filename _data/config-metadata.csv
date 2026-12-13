@@ -4,8 +4,6 @@ creator,Creator,
 date,Date Created,
 description,Description,
 subject,Subjects,true
-merchandise type,Merchandise Type
-venue,Venue
 location,Location
 latitude,Latitude
 longitude,Longitude
