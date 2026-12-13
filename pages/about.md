@@ -10,8 +10,6 @@ credits: true
 
 {% include feature/jumbotron.html objectid="/objects/truerespiteperf.jpg" %}
 
-{% include feature/nav-menu.html sections="About the Collection;About the About Page" %}
-
 ## About Eden Labrys
 
 Eden Labry’s is an informally organized all trans production collective based in Bloomington Indiana. Their stated focus is to put money into the pocket of trans women who otherwise are “less likely to get music jobs” due to transphobia. Eden Labrys works with artists from around the country including Minnesota, Philadelphia, Texas and Michigan. 
