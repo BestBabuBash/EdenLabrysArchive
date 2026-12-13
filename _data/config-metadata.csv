@@ -4,8 +4,8 @@ creator,Creator,
 date,Date Created,
 description,Description,
 subject,Subjects,true
-merch_type,Merch_Type
-venue,Venue
+merch_type,Merch_Type,
+venue,Venue,
 location,Location
 latitude,Latitude
 longitude,Longitude
